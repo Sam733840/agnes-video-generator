@@ -1,11 +1,14 @@
 {
-  "name": "my-agnes-marketplace",
-  "owner": { "name": "Sam733840" },
+  "name": "agnes-marketplace",
+  "description": "Agnes AI video plugin marketplace",
+  "owner": { "name": "Sam" },
   "plugins": [
     {
       "name": "agnes-video",
-      "source": "./",
-      "description": "Free AI video generator"
+      "source": ".",
+      "description": "Free AI video generator with Agnes AI",
+      "version": "1.0.0",
+      "author": { "name": "Sam" }
     }
   ]
 }
