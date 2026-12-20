@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "agnes-video",
-      "source": ".",
+      "source": "./plugins/agnes-video",
       "description": "Free AI video generator with Agnes AI",
       "version": "1.0.0",
       "author": { "name": "Sam" }
