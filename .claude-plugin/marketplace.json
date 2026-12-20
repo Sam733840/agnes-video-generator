@@ -1,0 +1,11 @@
+{
+  "name": "my-agnes-marketplace",
+  "owner": { "name": "Sam733840" },
+  "plugins": [
+    {
+      "name": "agnes-video",
+      "source": "./",
+      "description": "Free AI video generator"
+    }
+  ]
+}
